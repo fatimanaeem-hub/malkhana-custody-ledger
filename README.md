@@ -6,6 +6,18 @@ under **Police Rules 1934, r. 22.70**.
 
 Blockchain Empowerment Project · Fall 2026
 
+**Stack:** Solidity, Hardhat, ethers.js, Node.js, Express, IPFS CIDs, MetaMask
+
+## Team
+
+| Member | Main work |
+|---|---|
+| Fatima Naeem | Core contracts and custody workflow: evidence registry, two-phase handover, court orders, deployment, lifecycle tests |
+| Subhan Umer | Access control, threat model, attack and access-control tests |
+| Ahmed Bhatti | Off-chain indexer, web interface, gas optimisation, integrity tests |
+
+Details are in the [contribution matrix](docs/CONTRIBUTION-MATRIX.md).
+
 | Deliverable | Where |
 |---|---|
 | Architecture, diagrams, trust boundaries, data map | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) |
@@ -54,7 +66,7 @@ solc 0.8.28 (optimizer on, runs 200, evmVersion paris)
 ## 3. Setup
 
 ```bash
-cd malkhana-dapp
+cd malkhana-custody-ledger
 npm install
 npx hardhat compile
 npx hardhat test          # 50 tests
